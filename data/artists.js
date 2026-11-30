@@ -3390,5 +3390,41 @@ const ARTIST_INFO = {
     "country": null,
     "genre": null,
     "rule": 4
+  },
+  "서울 세계청년대회 특집": {
+    "country": null,
+    "genre": null,
+    "rule": 4
+  },
+  "Mumiy Troll": {
+    "country": "RU",
+    "genre": "rock",
+    "rule": 4,
+    "tags": [
+      {
+        "name": "russian",
+        "count": 2
+      },
+      {
+        "name": "russian rock",
+        "count": 2
+      },
+      {
+        "name": "rock",
+        "count": 1
+      },
+      {
+        "name": "alternative rock",
+        "count": 1
+      },
+      {
+        "name": "indie rock",
+        "count": 1
+      },
+      {
+        "name": "britpop",
+        "count": 1
+      }
+    ]
   }
 };
