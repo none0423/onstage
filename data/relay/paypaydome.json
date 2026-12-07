@@ -1,71 +1,7 @@
 {
- "updated": "2026-12-06T20:24:52.455Z",
- "count": 11,
+ "updated": "2026-12-07T07:57:34.893Z",
+ "count": 10,
  "events": [
-  {
-   "id": "jp-fuk-2026-12-04-SnowMan",
-   "auto": true,
-   "sourceName": "미즈호PayPay돔 후쿠오카 공식",
-   "artist": "Snow Man",
-   "tour": "DOME TOUR",
-   "category": "japan",
-   "country": "일본",
-   "city": "후쿠오카",
-   "venue": "미즈호PayPay돔 후쿠오카",
-   "mapQuery": "みずほPayPayドーム福岡",
-   "dates": [
-    "2026-12-04",
-    "2026-12-05",
-    "2026-12-06"
-   ],
-   "doorsNote": "공식 공지 참고",
-   "ticketOpen": null,
-   "ticketStatus": "예정",
-   "price": "예매처 공지 참고",
-   "vendor": {
-    "name": "공식 공연 페이지",
-    "url": "https://starto.jp/s/p/live/10578"
-   },
-   "otherVendors": [
-    {
-     "name": "이플러스 (e+)",
-     "url": "https://eplus.jp/sf/search?keyword=Snow%20Man"
-    },
-    {
-     "name": "티켓피아",
-     "url": "https://t.pia.jp/pia/search_all.do?kw=Snow%20Man"
-    },
-    {
-     "name": "로손티켓",
-     "url": "https://l-tike.com/search/?keyword=Snow%20Man"
-    }
-   ],
-   "goods": {
-    "note": "",
-    "url": null
-   },
-   "stay": {
-    "areas": [
-     {
-      "name": "도진마치 (唐人町)",
-      "note": "도보 15분 · 지하철 공항선"
-     },
-     {
-      "name": "텐진 (天神)",
-      "note": "지하철 10분 · 번화가, 셔틀버스"
-     },
-     {
-      "name": "하카타 (博多)",
-      "note": "지하철 15분 · 신칸센·공항 직결"
-     }
-    ]
-   },
-   "images": [],
-   "tips": "",
-   "source": "https://www.softbankhawks.co.jp/stadium/event_schedule/",
-   "tags": [],
-   "firstSeen": "2026-12-06T20:24:52.445Z"
-  },
   {
    "id": "jp-fuk-2026-12-12-HeySayJUMP",
    "auto": true,
@@ -127,7 +63,7 @@
    "tips": "",
    "source": "https://www.softbankhawks.co.jp/stadium/event_schedule/",
    "tags": [],
-   "firstSeen": "2026-12-06T20:24:52.445Z"
+   "firstSeen": "2026-12-07T07:57:34.879Z"
   },
   {
    "id": "jp-fuk-2026-12-19-TOMORROWXTOGETHER",
@@ -190,7 +126,7 @@
    "tips": "",
    "source": "https://www.softbankhawks.co.jp/stadium/event_schedule/",
    "tags": [],
-   "firstSeen": "2026-12-06T20:24:52.445Z"
+   "firstSeen": "2026-12-07T07:57:34.879Z"
   },
   {
    "id": "jp-fuk-2026-12-26-BIGBANG",
@@ -253,7 +189,7 @@
    "tips": "",
    "source": "https://www.softbankhawks.co.jp/stadium/event_schedule/",
    "tags": [],
-   "firstSeen": "2026-12-06T20:24:52.445Z"
+   "firstSeen": "2026-12-07T07:57:34.879Z"
   },
   {
    "id": "jp-fuk-2027-01-16-Number_i",
@@ -316,7 +252,7 @@
    "tips": "",
    "source": "https://www.softbankhawks.co.jp/stadium/event_schedule/",
    "tags": [],
-   "firstSeen": "2026-12-06T20:24:52.445Z"
+   "firstSeen": "2026-12-07T07:57:34.879Z"
   },
   {
    "id": "jp-fuk-2027-01-23-BrunoMarsTheRomantic",
@@ -379,7 +315,7 @@
    "tips": "",
    "source": "https://www.softbankhawks.co.jp/stadium/event_schedule/",
    "tags": [],
-   "firstSeen": "2026-12-06T20:24:52.445Z"
+   "firstSeen": "2026-12-07T07:57:34.879Z"
   },
   {
    "id": "jp-fuk-2027-01-30-FUKUOKAMUSICFES2027s",
@@ -442,7 +378,7 @@
    "tips": "",
    "source": "https://www.softbankhawks.co.jp/stadium/event_schedule/",
    "tags": [],
-   "firstSeen": "2026-12-06T20:24:52.445Z"
+   "firstSeen": "2026-12-07T07:57:34.879Z"
   },
   {
    "id": "jp-fuk-2027-02-06-ENHYPEN",
@@ -505,7 +441,7 @@
    "tips": "",
    "source": "https://www.softbankhawks.co.jp/stadium/event_schedule/",
    "tags": [],
-   "firstSeen": "2026-12-06T20:24:52.445Z"
+   "firstSeen": "2026-12-07T07:57:34.879Z"
   },
   {
    "id": "jp-fuk-2027-02-13-BEFIRST5thAnniversar",
@@ -568,7 +504,7 @@
    "tips": "",
    "source": "https://www.softbankhawks.co.jp/stadium/event_schedule/",
    "tags": [],
-   "firstSeen": "2026-12-06T20:24:52.445Z"
+   "firstSeen": "2026-12-07T07:57:34.879Z"
   },
   {
    "id": "jp-fuk-2027-03-13-ANISAMAFUKUOKA2027",
@@ -631,7 +567,7 @@
    "tips": "",
    "source": "https://www.softbankhawks.co.jp/stadium/event_schedule/",
    "tags": [],
-   "firstSeen": "2026-12-06T20:24:52.445Z"
+   "firstSeen": "2026-12-07T07:57:34.879Z"
   },
   {
    "id": "jp-fuk-2027-04-24-MrChildren",
@@ -694,7 +630,7 @@
    "tips": "",
    "source": "https://www.softbankhawks.co.jp/stadium/event_schedule/",
    "tags": [],
-   "firstSeen": "2026-12-06T20:24:52.445Z"
+   "firstSeen": "2026-12-07T07:57:34.879Z"
   }
  ]
 }
