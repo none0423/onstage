@@ -511,8 +511,28 @@ const ARTIST_INFO = {
     "genre": "rock"
   },
   "HANA": {
-    "country": null,
-    "genre": null
+    "country": "JP",
+    "genre": "jpop",
+    "rule": 4,
+    "tags": [
+      {
+        "name": "j-pop",
+        "count": 3
+      },
+      {
+        "name": "girl group",
+        "count": 1
+      },
+      {
+        "name": "female vocals",
+        "count": 1
+      },
+      {
+        "name": "alternative pop",
+        "count": 1
+      }
+    ],
+    "disamb": "Japanese group under B-RAVE"
   },
   "KB 조이올팍 페스티벌": {
     "country": null,
@@ -644,9 +664,20 @@ const ARTIST_INFO = {
     "genre": "rock"
   },
   "JX TOUR CONCERT: CORE": {
-    "country": null,
-    "genre": null,
-    "rule": 3
+    "country": "KR",
+    "genre": "kpop",
+    "rule": 4,
+    "tags": [
+      {
+        "name": "k-pop",
+        "count": 1
+      },
+      {
+        "name": "boy group",
+        "count": 1
+      }
+    ],
+    "disamb": "South Korean duo"
   },
   "JUNE": {
     "country": null,
@@ -3426,5 +3457,387 @@ const ARTIST_INFO = {
         "count": 1
       }
     ]
+  },
+  "ミュージカル『刀剣乱舞』 ～真剣乱舞祭2026～": {
+    "country": null,
+    "genre": null,
+    "rule": 4
+  },
+  "AND2BLE": {
+    "country": "KR",
+    "genre": "kpop",
+    "rule": 4,
+    "tags": [
+      {
+        "name": "k-pop",
+        "count": 1
+      },
+      {
+        "name": "boy group",
+        "count": 1
+      }
+    ]
+  },
+  "-真天地開闢集団-ジグザグ": {
+    "country": null,
+    "genre": null,
+    "rule": 4
+  },
+  "아시안 팝 스테이지 vol.2": {
+    "country": null,
+    "genre": null,
+    "rule": 4
+  },
+  "장범준 겨울": {
+    "country": null,
+    "genre": null,
+    "rule": 4
+  },
+  "Testing, testing, testing": {
+    "country": null,
+    "genre": null,
+    "rule": 4
+  },
+  "키라라 연말": {
+    "country": null,
+    "genre": null,
+    "rule": 4
+  },
+  "THE BOYZ": {
+    "country": "KR",
+    "genre": "kpop",
+    "rule": 4,
+    "tags": [
+      {
+        "name": "k-pop",
+        "count": 3
+      },
+      {
+        "name": "boy group",
+        "count": 2
+      },
+      {
+        "name": "kpop",
+        "count": 1
+      },
+      {
+        "name": "4th gen k-pop",
+        "count": 1
+      }
+    ],
+    "disamb": "South Korean boy group"
+  },
+  "福山雅治": {
+    "country": "JP",
+    "genre": "ballad",
+    "rule": 4,
+    "tags": [
+      {
+        "name": "j-pop",
+        "count": 1
+      },
+      {
+        "name": "singer-songwriter",
+        "count": 1
+      },
+      {
+        "name": "pop",
+        "count": 1
+      },
+      {
+        "name": "ballad",
+        "count": 1
+      },
+      {
+        "name": "likedis auto",
+        "count": 1
+      }
+    ]
+  },
+  "Minsan Year Ender": {
+    "country": null,
+    "genre": null,
+    "rule": 4
+  },
+  "JEONG EUNJI": {
+    "country": "KR",
+    "genre": "kpop",
+    "rule": 4,
+    "tags": [
+      {
+        "name": "k-pop",
+        "count": 1
+      }
+    ]
+  },
+  "마마무": {
+    "country": "KR",
+    "genre": "kpop",
+    "rule": 4,
+    "tags": [
+      {
+        "name": "k-pop",
+        "count": 4
+      },
+      {
+        "name": "girl group",
+        "count": 3
+      },
+      {
+        "name": "kpop",
+        "count": 1
+      },
+      {
+        "name": "south korea",
+        "count": 1
+      },
+      {
+        "name": "mamamoo",
+        "count": 1
+      }
+    ]
+  },
+  "Free Hukky Shibaseki & the God Sun Symphony Group: Odyssey.1": {
+    "country": null,
+    "genre": null,
+    "rule": 4
+  },
+  "FUWA VOL.1": {
+    "country": null,
+    "genre": null,
+    "rule": 4
+  },
+  "Frost Children": {
+    "country": null,
+    "genre": null,
+    "rule": 4
+  },
+  "손빈아": {
+    "country": null,
+    "genre": null,
+    "rule": 4
+  },
+  "CITY OF ONF": {
+    "country": null,
+    "genre": null,
+    "rule": 4
+  },
+  "TAEYEON": {
+    "country": "KR",
+    "genre": "kpop",
+    "rule": 4,
+    "tags": [
+      {
+        "name": "k-pop",
+        "count": 4
+      },
+      {
+        "name": "kpop",
+        "count": 1
+      },
+      {
+        "name": "2nd gen k-pop",
+        "count": 1
+      },
+      {
+        "name": "idol solo",
+        "count": 1
+      }
+    ]
+  },
+  "이준호": {
+    "country": null,
+    "genre": null,
+    "rule": 4
+  },
+  "코슈니에": {
+    "country": null,
+    "genre": null,
+    "rule": 4
+  },
+  "HVOB": {
+    "country": "AT",
+    "genre": "etc",
+    "rule": 4,
+    "tags": [
+      {
+        "name": "techno",
+        "count": 1
+      },
+      {
+        "name": "electronica",
+        "count": 1
+      }
+    ]
+  },
+  "ATEEZ": {
+    "country": "KR",
+    "genre": "kpop",
+    "rule": 4,
+    "tags": [
+      {
+        "name": "k-pop",
+        "count": 5
+      },
+      {
+        "name": "boy band",
+        "count": 4
+      },
+      {
+        "name": "boy group",
+        "count": 3
+      },
+      {
+        "name": "male vocals",
+        "count": 1
+      },
+      {
+        "name": "4th gen k-pop",
+        "count": 1
+      }
+    ]
+  },
+  "박서진": {
+    "country": "KR",
+    "genre": null,
+    "rule": 4,
+    "tags": [],
+    "disamb": "violist"
+  },
+  "SON TAEJIN": {
+    "country": null,
+    "genre": null,
+    "rule": 4
+  },
+  "can’t be blue": {
+    "country": "KR",
+    "genre": "kpop",
+    "rule": 4,
+    "tags": [
+      {
+        "name": "alternative rock",
+        "count": 1
+      },
+      {
+        "name": "k-pop",
+        "count": 1
+      }
+    ]
+  },
+  "술탄오브더디스코": {
+    "country": null,
+    "genre": null,
+    "rule": 4
+  },
+  "朝井リョウ・加藤千恵 信頼できない1万人の語り手 in 横浜アリーナ": {
+    "country": null,
+    "genre": null,
+    "rule": 4
+  },
+  "indigo la End ONEMAN": {
+    "country": null,
+    "genre": null,
+    "rule": 4
+  },
+  "Tiffany": {
+    "country": null,
+    "genre": null,
+    "rule": 4
+  },
+  "Breezy Boys & Girls": {
+    "country": null,
+    "genre": null,
+    "rule": 4
+  },
+  "SPITZ": {
+    "country": "JP",
+    "genre": "rock",
+    "rule": 4,
+    "tags": [
+      {
+        "name": "rock",
+        "count": 1
+      },
+      {
+        "name": "j-rock",
+        "count": 1
+      },
+      {
+        "name": "pop rock",
+        "count": 1
+      },
+      {
+        "name": "fixme label mess",
+        "count": 1
+      }
+    ]
+  },
+  "이은미": {
+    "country": "KR",
+    "genre": "ballad",
+    "rule": 4,
+    "tags": [
+      {
+        "name": "korean ballad",
+        "count": 1
+      }
+    ]
+  },
+  "Disney on CLASSIC Premium 『塔の上のラプンツェル』イン・コンサート": {
+    "country": null,
+    "genre": null,
+    "rule": 4
+  },
+  "ACEes": {
+    "country": null,
+    "genre": null,
+    "rule": 4
+  },
+  "1’MM AHEAD": {
+    "country": null,
+    "genre": null,
+    "rule": 4
+  },
+  "Playback Music Festival": {
+    "country": null,
+    "genre": null,
+    "rule": 4
+  },
+  "Mother's Day": {
+    "country": null,
+    "genre": null,
+    "rule": 4
+  },
+  "ASIAN KUNG-FU GENERATION 30th Anniversary Extra": {
+    "country": "JP",
+    "genre": "rock",
+    "rule": 4,
+    "tags": [
+      {
+        "name": "j-rock",
+        "count": 7
+      },
+      {
+        "name": "rock",
+        "count": 2
+      },
+      {
+        "name": "power pop",
+        "count": 2
+      },
+      {
+        "name": "alternative rock",
+        "count": 1
+      },
+      {
+        "name": "japanese",
+        "count": 1
+      },
+      {
+        "name": "japanese band",
+        "count": 1
+      }
+    ],
+    "disamb": "Japanese rock band"
   }
 };
