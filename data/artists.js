@@ -3839,5 +3839,143 @@ const ARTIST_INFO = {
       }
     ],
     "disamb": "Japanese rock band"
+  },
+  "테이크원, 녹색이념 X 상업예술": {
+    "country": "KR",
+    "genre": "hiphop",
+    "rule": 4,
+    "tags": [],
+    "disamb": "South Korean rapper"
+  },
+  "서은광": {
+    "country": "KR",
+    "genre": "kpop",
+    "rule": 4,
+    "tags": [
+      {
+        "name": "k-pop",
+        "count": 1
+      }
+    ],
+    "disamb": "BTOB"
+  },
+  "잭킹콩 새해": {
+    "country": null,
+    "genre": null,
+    "rule": 4
+  },
+  "KAI B-day PARTY": {
+    "country": null,
+    "genre": null,
+    "rule": 4
+  },
+  "우리들의 발라드2": {
+    "country": null,
+    "genre": null,
+    "rule": 4
+  },
+  "Love 972": {
+    "country": null,
+    "genre": null,
+    "rule": 4
+  },
+  "LUNA SEA PRESENTS TRIBUTE LIVE 真矢祭": {
+    "country": null,
+    "genre": null,
+    "rule": 4
+  },
+  "Shinsei Kamattechan (신세이 카맛테쨩) Extra": {
+    "country": null,
+    "genre": null,
+    "rule": 4
+  },
+  "Frances Yip, Elisa Chan": {
+    "country": "HK",
+    "genre": "pop",
+    "rule": 4,
+    "tags": [
+      {
+        "name": "chinese",
+        "count": 1
+      },
+      {
+        "name": "pop",
+        "count": 1
+      },
+      {
+        "name": "cantopop",
+        "count": 1
+      }
+    ]
+  },
+  "ASAP XP": {
+    "country": null,
+    "genre": null,
+    "rule": 4
+  },
+  "Minami": {
+    "country": null,
+    "genre": null,
+    "rule": 4
+  },
+  "THE ORAL CIGARETTES": {
+    "country": "JP",
+    "genre": "rock",
+    "rule": 4,
+    "tags": [
+      {
+        "name": "j-rock",
+        "count": 2
+      },
+      {
+        "name": "alternative rock",
+        "count": 1
+      },
+      {
+        "name": "pop rock",
+        "count": 1
+      },
+      {
+        "name": "garage rock",
+        "count": 1
+      }
+    ]
+  },
+  "Yellowcard": {
+    "country": "US",
+    "genre": "rock",
+    "rule": 4,
+    "tags": [
+      {
+        "name": "pop punk",
+        "count": 5
+      },
+      {
+        "name": "alternative rock",
+        "count": 2
+      },
+      {
+        "name": "punk",
+        "count": 2
+      },
+      {
+        "name": "punk rock",
+        "count": 2
+      },
+      {
+        "name": "rock",
+        "count": 1
+      },
+      {
+        "name": "emo",
+        "count": 1
+      }
+    ],
+    "disamb": "US pop punk band"
+  },
+  "KESSOKUBAND": {
+    "country": null,
+    "genre": null,
+    "rule": 4
   }
 };
