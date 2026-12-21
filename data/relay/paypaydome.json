@@ -1,70 +1,7 @@
 {
- "updated": "2026-12-20T21:30:01.590Z",
- "count": 9,
+ "updated": "2026-12-21T05:26:35.169Z",
+ "count": 8,
  "events": [
-  {
-   "id": "jp-fuk-2026-12-19-TOMORROWXTOGETHER",
-   "auto": true,
-   "sourceName": "미즈호PayPay돔 후쿠오카 공식",
-   "artist": "『TOMORROW X TOGETHER",
-   "tour": "WORLD TOUR ＜STEAL THE WIND＞ IN JAPAN』",
-   "category": "japan",
-   "country": "일본",
-   "city": "후쿠오카",
-   "venue": "미즈호PayPay돔 후쿠오카",
-   "mapQuery": "みずほPayPayドーム福岡",
-   "dates": [
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "doorsNote": "공식 공지 참고",
-   "ticketOpen": null,
-   "ticketStatus": "예정",
-   "price": "예매처 공지 참고",
-   "vendor": {
-    "name": "공식 공연 페이지",
-    "url": "https://txt-official.jp/schedule/48c51480efd9"
-   },
-   "otherVendors": [
-    {
-     "name": "이플러스 (e+)",
-     "url": "https://eplus.jp/sf/search?keyword=%E3%80%8ETOMORROW%20X%20TOGETHER"
-    },
-    {
-     "name": "티켓피아",
-     "url": "https://t.pia.jp/pia/search_all.do?kw=%E3%80%8ETOMORROW%20X%20TOGETHER"
-    },
-    {
-     "name": "로손티켓",
-     "url": "https://l-tike.com/search/?keyword=%E3%80%8ETOMORROW%20X%20TOGETHER"
-    }
-   ],
-   "goods": {
-    "note": "",
-    "url": null
-   },
-   "stay": {
-    "areas": [
-     {
-      "name": "도진마치 (唐人町)",
-      "note": "도보 15분 · 지하철 공항선"
-     },
-     {
-      "name": "텐진 (天神)",
-      "note": "지하철 10분 · 번화가, 셔틀버스"
-     },
-     {
-      "name": "하카타 (博多)",
-      "note": "지하철 15분 · 신칸센·공항 직결"
-     }
-    ]
-   },
-   "images": [],
-   "tips": "",
-   "source": "https://www.softbankhawks.co.jp/stadium/event_schedule/",
-   "tags": [],
-   "firstSeen": "2026-12-20T21:30:01.576Z"
-  },
   {
    "id": "jp-fuk-2026-12-26-BIGBANG",
    "auto": true,
@@ -126,7 +63,7 @@
    "tips": "",
    "source": "https://www.softbankhawks.co.jp/stadium/event_schedule/",
    "tags": [],
-   "firstSeen": "2026-12-20T21:30:01.576Z"
+   "firstSeen": "2026-12-21T05:26:35.036Z"
   },
   {
    "id": "jp-fuk-2027-01-16-Number_i",
@@ -189,7 +126,7 @@
    "tips": "",
    "source": "https://www.softbankhawks.co.jp/stadium/event_schedule/",
    "tags": [],
-   "firstSeen": "2026-12-20T21:30:01.576Z"
+   "firstSeen": "2026-12-21T05:26:35.036Z"
   },
   {
    "id": "jp-fuk-2027-01-23-BrunoMarsTheRomantic",
@@ -252,7 +189,7 @@
    "tips": "",
    "source": "https://www.softbankhawks.co.jp/stadium/event_schedule/",
    "tags": [],
-   "firstSeen": "2026-12-20T21:30:01.576Z"
+   "firstSeen": "2026-12-21T05:26:35.036Z"
   },
   {
    "id": "jp-fuk-2027-01-30-FUKUOKAMUSICFES2027s",
@@ -315,7 +252,7 @@
    "tips": "",
    "source": "https://www.softbankhawks.co.jp/stadium/event_schedule/",
    "tags": [],
-   "firstSeen": "2026-12-20T21:30:01.576Z"
+   "firstSeen": "2026-12-21T05:26:35.036Z"
   },
   {
    "id": "jp-fuk-2027-02-06-ENHYPEN",
@@ -378,7 +315,7 @@
    "tips": "",
    "source": "https://www.softbankhawks.co.jp/stadium/event_schedule/",
    "tags": [],
-   "firstSeen": "2026-12-20T21:30:01.576Z"
+   "firstSeen": "2026-12-21T05:26:35.036Z"
   },
   {
    "id": "jp-fuk-2027-02-13-BEFIRST5thAnniversar",
@@ -441,7 +378,7 @@
    "tips": "",
    "source": "https://www.softbankhawks.co.jp/stadium/event_schedule/",
    "tags": [],
-   "firstSeen": "2026-12-20T21:30:01.576Z"
+   "firstSeen": "2026-12-21T05:26:35.036Z"
   },
   {
    "id": "jp-fuk-2027-03-13-ANISAMAFUKUOKA2027",
@@ -504,7 +441,7 @@
    "tips": "",
    "source": "https://www.softbankhawks.co.jp/stadium/event_schedule/",
    "tags": [],
-   "firstSeen": "2026-12-20T21:30:01.576Z"
+   "firstSeen": "2026-12-21T05:26:35.036Z"
   },
   {
    "id": "jp-fuk-2027-04-24-MrChildren",
@@ -567,7 +504,7 @@
    "tips": "",
    "source": "https://www.softbankhawks.co.jp/stadium/event_schedule/",
    "tags": [],
-   "firstSeen": "2026-12-20T21:30:01.576Z"
+   "firstSeen": "2026-12-21T05:26:35.036Z"
   }
  ]
 }
