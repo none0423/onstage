@@ -3977,5 +3977,153 @@ const ARTIST_INFO = {
     "country": null,
     "genre": null,
     "rule": 4
+  },
+  "布袋 寅泰": {
+    "country": "JP",
+    "genre": "rock",
+    "rule": 4,
+    "tags": [
+      {
+        "name": "rock",
+        "count": 3
+      },
+      {
+        "name": "japan",
+        "count": 2
+      },
+      {
+        "name": "guitarist",
+        "count": 1
+      },
+      {
+        "name": "guitar virtuoso",
+        "count": 1
+      },
+      {
+        "name": "fixme label mess",
+        "count": 1
+      },
+      {
+        "name": "zainichi korean",
+        "count": 1
+      }
+    ]
+  },
+  "THE ALFEE": {
+    "country": "JP",
+    "genre": "rock",
+    "rule": 4,
+    "tags": [
+      {
+        "name": "progressive rock",
+        "count": 1
+      },
+      {
+        "name": "folk rock",
+        "count": 1
+      },
+      {
+        "name": "j-rock",
+        "count": 1
+      },
+      {
+        "name": "pop rock",
+        "count": 1
+      },
+      {
+        "name": "fixme label mess",
+        "count": 1
+      },
+      {
+        "name": "flugels",
+        "count": 1
+      }
+    ]
+  },
+  "Born to Shine": {
+    "country": null,
+    "genre": null,
+    "rule": 4
+  },
+  "LEE CHAEYEON": {
+    "country": "KR",
+    "genre": "kpop",
+    "rule": 4,
+    "tags": [
+      {
+        "name": "k-pop",
+        "count": 2
+      }
+    ]
+  },
+  "KIM JAE JOONG J-Party": {
+    "country": null,
+    "genre": null,
+    "rule": 4
+  },
+  "EN 王翊恩": {
+    "country": "CN",
+    "genre": null,
+    "rule": 4,
+    "tags": [],
+    "disamb": "Chinese singer"
+  },
+  "kanekoayano": {
+    "country": "JP",
+    "genre": "rock",
+    "rule": 4,
+    "tags": [
+      {
+        "name": "indie rock",
+        "count": 1
+      }
+    ],
+    "disamb": "band"
+  },
+  "EVAN FAN": {
+    "country": null,
+    "genre": null,
+    "rule": 4
+  },
+  "오카시": {
+    "country": null,
+    "genre": null,
+    "rule": 4
+  },
+  "IU": {
+    "country": null,
+    "genre": null,
+    "rule": 4
+  },
+  "G-Devith": {
+    "country": "KH",
+    "genre": null,
+    "rule": 4,
+    "tags": []
+  },
+  "언더스코어스": {
+    "country": null,
+    "genre": null,
+    "rule": 4
+  },
+  "MaSiWei": {
+    "country": null,
+    "genre": null,
+    "rule": 4
+  },
+  "Bleech": {
+    "country": null,
+    "genre": null,
+    "rule": 4
+  },
+  "Minami (美波) Timesick Traveler": {
+    "country": null,
+    "genre": null,
+    "rule": 4
+  },
+  "Himaya Worship Festival": {
+    "country": null,
+    "genre": null,
+    "rule": 4
   }
 };
