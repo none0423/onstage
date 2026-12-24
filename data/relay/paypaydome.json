@@ -1,7 +1,70 @@
 {
- "updated": "2026-12-23T22:52:17.133Z",
- "count": 8,
+ "updated": "2026-12-24T05:56:54.120Z",
+ "count": 10,
  "events": [
+  {
+   "id": "jp-fuk-2026-06-27-SBIMUSICCIRCUSFUKUOK",
+   "auto": true,
+   "sourceName": "미즈호PayPay돔 후쿠오카 공식",
+   "artist": "SBI MUSIC CIRCUS FUKUOKA-Beat Drop- partner with SoftBank HAWKS",
+   "tour": "미즈호PayPay돔 후쿠오카 공연",
+   "category": "japan",
+   "country": "일본",
+   "city": "후쿠오카",
+   "venue": "미즈호PayPay돔 후쿠오카",
+   "mapQuery": "みずほPayPayドーム福岡",
+   "dates": [
+    "2026-06-27",
+    "2027-06-05"
+   ],
+   "doorsNote": "공식 공지 참고",
+   "ticketOpen": null,
+   "ticketStatus": "예정",
+   "price": "예매처 공지 참고",
+   "vendor": {
+    "name": "공식 공연 페이지",
+    "url": "https://sbimusiccircus.co.jp/sbimusiccircus/fukuoka"
+   },
+   "otherVendors": [
+    {
+     "name": "이플러스 (e+)",
+     "url": "https://eplus.jp/sf/search?keyword=SBI%20MUSIC%20CIRCUS%20FUKUOKA-Beat%20Drop-%20partner%20with%20SoftBank%20HAWKS"
+    },
+    {
+     "name": "티켓피아",
+     "url": "https://t.pia.jp/pia/search_all.do?kw=SBI%20MUSIC%20CIRCUS%20FUKUOKA-Beat%20Drop-%20partner%20with%20SoftBank%20HAWKS"
+    },
+    {
+     "name": "로손티켓",
+     "url": "https://l-tike.com/search/?keyword=SBI%20MUSIC%20CIRCUS%20FUKUOKA-Beat%20Drop-%20partner%20with%20SoftBank%20HAWKS"
+    }
+   ],
+   "goods": {
+    "note": "",
+    "url": null
+   },
+   "stay": {
+    "areas": [
+     {
+      "name": "도진마치 (唐人町)",
+      "note": "도보 15분 · 지하철 공항선"
+     },
+     {
+      "name": "텐진 (天神)",
+      "note": "지하철 10분 · 번화가, 셔틀버스"
+     },
+     {
+      "name": "하카타 (博多)",
+      "note": "지하철 15분 · 신칸센·공항 직결"
+     }
+    ]
+   },
+   "images": [],
+   "tips": "",
+   "source": "https://www.softbankhawks.co.jp/stadium/event_schedule/",
+   "tags": [],
+   "firstSeen": "2026-12-24T05:56:54.104Z"
+  },
   {
    "id": "jp-fuk-2026-12-26-BIGBANG",
    "auto": true,
@@ -63,7 +126,7 @@
    "tips": "",
    "source": "https://www.softbankhawks.co.jp/stadium/event_schedule/",
    "tags": [],
-   "firstSeen": "2026-12-23T22:52:16.869Z"
+   "firstSeen": "2026-12-24T05:56:54.104Z"
   },
   {
    "id": "jp-fuk-2027-01-16-Number_i",
@@ -126,7 +189,7 @@
    "tips": "",
    "source": "https://www.softbankhawks.co.jp/stadium/event_schedule/",
    "tags": [],
-   "firstSeen": "2026-12-23T22:52:16.869Z"
+   "firstSeen": "2026-12-24T05:56:54.104Z"
   },
   {
    "id": "jp-fuk-2027-01-23-BrunoMarsTheRomantic",
@@ -189,7 +252,7 @@
    "tips": "",
    "source": "https://www.softbankhawks.co.jp/stadium/event_schedule/",
    "tags": [],
-   "firstSeen": "2026-12-23T22:52:16.869Z"
+   "firstSeen": "2026-12-24T05:56:54.104Z"
   },
   {
    "id": "jp-fuk-2027-01-30-FUKUOKAMUSICFES2027s",
@@ -252,7 +315,7 @@
    "tips": "",
    "source": "https://www.softbankhawks.co.jp/stadium/event_schedule/",
    "tags": [],
-   "firstSeen": "2026-12-23T22:52:16.869Z"
+   "firstSeen": "2026-12-24T05:56:54.104Z"
   },
   {
    "id": "jp-fuk-2027-02-06-ENHYPEN",
@@ -315,7 +378,7 @@
    "tips": "",
    "source": "https://www.softbankhawks.co.jp/stadium/event_schedule/",
    "tags": [],
-   "firstSeen": "2026-12-23T22:52:16.869Z"
+   "firstSeen": "2026-12-24T05:56:54.104Z"
   },
   {
    "id": "jp-fuk-2027-02-13-BEFIRST5thAnniversar",
@@ -378,7 +441,7 @@
    "tips": "",
    "source": "https://www.softbankhawks.co.jp/stadium/event_schedule/",
    "tags": [],
-   "firstSeen": "2026-12-23T22:52:16.869Z"
+   "firstSeen": "2026-12-24T05:56:54.104Z"
   },
   {
    "id": "jp-fuk-2027-03-13-ANISAMAFUKUOKA2027",
@@ -441,7 +504,7 @@
    "tips": "",
    "source": "https://www.softbankhawks.co.jp/stadium/event_schedule/",
    "tags": [],
-   "firstSeen": "2026-12-23T22:52:16.869Z"
+   "firstSeen": "2026-12-24T05:56:54.104Z"
   },
   {
    "id": "jp-fuk-2027-04-24-MrChildren",
@@ -504,7 +567,70 @@
    "tips": "",
    "source": "https://www.softbankhawks.co.jp/stadium/event_schedule/",
    "tags": [],
-   "firstSeen": "2026-12-23T22:52:16.869Z"
+   "firstSeen": "2026-12-24T05:56:54.104Z"
+  },
+  {
+   "id": "jp-fuk-2027-11-13-OFFICIALHIGEDANDISM",
+   "auto": true,
+   "sourceName": "미즈호PayPay돔 후쿠오카 공식",
+   "artist": "OFFICIAL HIGE DANDISM",
+   "tour": "DOME TOUR 2027-2028",
+   "category": "japan",
+   "country": "일본",
+   "city": "후쿠오카",
+   "venue": "미즈호PayPay돔 후쿠오카",
+   "mapQuery": "みずほPayPayドーム福岡",
+   "dates": [
+    "2027-11-13",
+    "2027-11-14"
+   ],
+   "doorsNote": "공식 공지 참고",
+   "ticketOpen": null,
+   "ticketStatus": "예정",
+   "price": "예매처 공지 참고",
+   "vendor": {
+    "name": "공식 공연 페이지",
+    "url": "https://higedan.com/news/detail/101778"
+   },
+   "otherVendors": [
+    {
+     "name": "이플러스 (e+)",
+     "url": "https://eplus.jp/sf/search?keyword=OFFICIAL%20HIGE%20DANDISM"
+    },
+    {
+     "name": "티켓피아",
+     "url": "https://t.pia.jp/pia/search_all.do?kw=OFFICIAL%20HIGE%20DANDISM"
+    },
+    {
+     "name": "로손티켓",
+     "url": "https://l-tike.com/search/?keyword=OFFICIAL%20HIGE%20DANDISM"
+    }
+   ],
+   "goods": {
+    "note": "",
+    "url": null
+   },
+   "stay": {
+    "areas": [
+     {
+      "name": "도진마치 (唐人町)",
+      "note": "도보 15분 · 지하철 공항선"
+     },
+     {
+      "name": "텐진 (天神)",
+      "note": "지하철 10분 · 번화가, 셔틀버스"
+     },
+     {
+      "name": "하카타 (博多)",
+      "note": "지하철 15분 · 신칸센·공항 직결"
+     }
+    ]
+   },
+   "images": [],
+   "tips": "",
+   "source": "https://www.softbankhawks.co.jp/stadium/event_schedule/",
+   "tags": [],
+   "firstSeen": "2026-12-24T05:56:54.104Z"
   }
  ]
 }
