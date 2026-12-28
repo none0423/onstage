@@ -4125,5 +4125,114 @@ const ARTIST_INFO = {
     "country": null,
     "genre": null,
     "rule": 4
+  },
+  "SBI MUSIC CIRCUS FUKUOKA-Beat Drop- partner with SoftBank HAWKS": {
+    "country": null,
+    "genre": null,
+    "rule": 4
+  },
+  "関西ジュニア": {
+    "country": "JP",
+    "genre": "jpop",
+    "rule": 4,
+    "tags": [],
+    "disamb": "Japanese trainee idol group, formerly known as Kansai Johnny's Jr."
+  },
+  "Chan PAZU RELEASE SESSION": {
+    "country": null,
+    "genre": null,
+    "rule": 4
+  },
+  "KC 2st Concert: KOLLECTIVE": {
+    "country": null,
+    "genre": null,
+    "rule": 4
+  },
+  "볼빨간사춘기": {
+    "country": "KR",
+    "genre": "kpop",
+    "rule": 4,
+    "tags": [
+      {
+        "name": "kpop",
+        "count": 1
+      },
+      {
+        "name": "girl group",
+        "count": 1
+      },
+      {
+        "name": "k-pop",
+        "count": 1
+      }
+    ]
+  },
+  "Minsan Year Starter": {
+    "country": null,
+    "genre": null,
+    "rule": 4
+  },
+  "777 Festival vol.7": {
+    "country": null,
+    "genre": null,
+    "rule": 4
+  },
+  "KickFlip the": {
+    "country": null,
+    "genre": null,
+    "rule": 4
+  },
+  "LEE YOUNGJI": {
+    "country": null,
+    "genre": null,
+    "rule": 4
+  },
+  "Chevon pre. Yoshinani ~ GAIDEN ~": {
+    "country": null,
+    "genre": null,
+    "rule": 4
+  },
+  "TAEYONG": {
+    "country": "KR",
+    "genre": "kpop",
+    "rule": 4,
+    "tags": [
+      {
+        "name": "k-pop",
+        "count": 3
+      }
+    ]
+  },
+  "AoiEir": {
+    "country": null,
+    "genre": null,
+    "rule": 4
+  },
+  "OFFICIAL HIGE DANDISM": {
+    "country": "JP",
+    "genre": "rock",
+    "rule": 4,
+    "tags": [
+      {
+        "name": "pop rock",
+        "count": 4
+      },
+      {
+        "name": "j-pop",
+        "count": 3
+      },
+      {
+        "name": "rock",
+        "count": 2
+      },
+      {
+        "name": "j-rock",
+        "count": 2
+      },
+      {
+        "name": "piano rock",
+        "count": 2
+      }
+    ]
   }
 };
